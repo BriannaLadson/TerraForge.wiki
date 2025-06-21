@@ -133,7 +133,7 @@ Now whenever you call the instance's .generate method, it'll use the noise types
 ## Adding Custom Noise Types
 Adding custom noise types is the same exact process as changing the elevation noise type.
 1. Create a dictionary that will store the settings
-2. Configure the seed, octaves, persistence, and lacunarity parameters
+2. Configure the seed, octaves, persistence, lacunarity, and falloff parameters
 3. Set a min_color and max_color
 4. Create a noise types dictionary and store the settings dictionary
 5. Pass the noise types dictionary into the TerraForge instance

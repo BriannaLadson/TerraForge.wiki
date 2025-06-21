@@ -63,6 +63,56 @@ Below are images of elevation maps where the min/max colors are different but th
 ![elevation_map](https://github.com/user-attachments/assets/64d262eb-7251-47d5-815b-5b95d0988040)
 ![elevation_map](https://github.com/user-attachments/assets/a5ecd6b3-a03b-43d9-a14f-b4009f735cb4)
 
+### Adding Falloff
+After the noise map is generated, a falloff can be applied to reduce noise values toward the edges of the map while keeping the center values higher. This effect is useful for creating island-like terrain where elevation drops off near the borders.
+
+To set the falloff option, start with adding an empty dictionary.
+
+```
+falloff = {}
+```
+
+Next, set the type of falloff to use. The only option available right now is the radial.
+
+
+```
+falloff = {
+     "type": "radial",
+}
+```
+
+Finally, set how strong you want the falloff to be. It has to be a float between 0 and 1. Setting it to 0 disables the falloff.
+
+```
+falloff = {
+     "type": "radial",
+     "strength": .5,
+}
+```
+
+Here it is added to the elevation noise type.
+
+```
+elevation = {
+     "seed": 1, 
+     "octaves": 5, 
+     "persistence": .5, 
+     "lacunarity": 2, 
+     "min_color": "#1a1a2e", 
+     "max_color": "#e94560",
+     "falloff": {
+          "type": "radial",
+          "strength": .5,
+     }
+}
+```
+Below are images where the falloff is different but the rest of the settings are the same.
+
+![biome_map](https://github.com/user-attachments/assets/a5e44df1-ba87-4db9-b25a-7c6f6abab768)
+![biome_map](https://github.com/user-attachments/assets/1b67813d-41f4-40a3-a725-40dc20b9dc23)
+![biome_map](https://github.com/user-attachments/assets/0c809fd1-86d3-41f8-9a45-20733b0ff73b)
+***
+
 ### Adding the Elevation Noise Type to TerraForge
 The final step is to add the elevation noise type to TerraForge.
 

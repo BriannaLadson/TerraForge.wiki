@@ -14,9 +14,9 @@ Below are images of maps where the map_size is different but the image_size is t
 ***
 
 ## Setting the Image Size
-The default image size is whatever the map size is. To change the image size, pass in the image_size parameters and set it to a positive integer.
+The default image size is whatever the map size is. To change the image size, pass in the image_size parameter and set it to a tuple that contains the width and height of your desired size.
 
-`generator = TerraForge(image_size=200)`
+`generator = TerraForge(image_size=(200,300))`
 
 Below are images of maps where the image_size is different but the map_size is the same.
 

@@ -113,6 +113,31 @@ Below are images where the falloff is different but the rest of the settings are
 ![biome_map](https://github.com/user-attachments/assets/0c809fd1-86d3-41f8-9a45-20733b0ff73b)
 ***
 
+### Adding Zoom
+Zoom determines how zoomed in/out the map is. Counterintuitively, higher numbers decrease zoom and lower numbers increase it. Zoom can be set to any positive float.
+
+```
+elevation = {
+     "seed": 1, 
+     "octaves": 5, 
+     "persistence": .5, 
+     "lacunarity": 2, 
+     "min_color": "#1a1a2e", 
+     "max_color": "#e94560",
+     "falloff": {
+          "type": "radial",
+          "strength": .5,
+     },
+     "zoom": 1,
+}
+```
+
+Below are images of maps where the zoom is different but the rest of the settings are the same. Can you tell which one has the lower zoom value?
+
+![biome_map](https://github.com/user-attachments/assets/078f13e8-7b8a-47f7-8d59-ef40e662538c)
+![biome_map](https://github.com/user-attachments/assets/00b6cc17-b95e-4b45-9f38-ae233d645c07)
+***
+
 ### Adding the Elevation Noise Type to TerraForge
 The final step is to add the elevation noise type to TerraForge.
 
@@ -129,6 +154,8 @@ Pass the noise_types into an instance of TerraForge.
 `generator = TerraForge(noise_types=noise_types)`
 
 Now whenever you call the instance's .generate method, it'll use the noise types you passed in to generate the map.
+
+***
 
 ## Adding Custom Noise Types
 Adding custom noise types is the same exact process as changing the elevation noise type.

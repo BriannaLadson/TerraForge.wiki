@@ -11,7 +11,7 @@ You need to install the following libraries in order to use TerraForge:
 
 ***
 ## 🌍 TerraForge
-1. [Getting Started](https://github.com/BriannaLadson/TerraForge/wiki/Getting-Started)
+1. [Getting Started with TerraForge](https://github.com/BriannaLadson/TerraForge/wiki/Getting-Started)
 2. [Customizing Noise Types](https://github.com/BriannaLadson/TerraForge/wiki/Customizing-Noise-Types)
 3. [Customizing Biomes](https://github.com/BriannaLadson/TerraForge/wiki/Customizing-Biomes)
 4. [Setting Map Size, Image Size & Output Directory](https://github.com/BriannaLadson/TerraForge/wiki/Setting-Map-Size,-Image-Size-&-Output-Directory)

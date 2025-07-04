@@ -4,7 +4,7 @@ In order to use **DungeonForge** you need to either have the dungeonforge.py in 
 Once you have that setup, the first thing you need to do is import it into your file.
 
 ```
-dungeonforge import DungeonForge
+from dungeonforge import DungeonForge
 ```
 
 Next, you have to initialize it.

@@ -83,3 +83,7 @@ generator = DungeonForge(
    z_levels = 5,
 )
 ```
+
+Below is a short clip of the **dungeon_demo.py**, which allows you to move between the dungeon levels. 
+
+![DungeonForge Gif](https://github.com/user-attachments/assets/4fd87d6f-8627-4d3b-953a-6a0b51fd070e)

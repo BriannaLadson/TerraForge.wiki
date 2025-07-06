@@ -1,5 +1,22 @@
-# Setting Up TerraForge
-Assuming that you have the terraforge.py in your working directory, the first thing you have to do is import it into your file.
+# Requirements
+You'll need to install the following libraries in order to use TerraForge.
+* [noise](https://pypi.org/project/noise/)
+* [numpy](https://pypi.org/project/numpy/)
+* [pillow](https://pypi.org/project/pillow/)
+
+You can pip install them by using the following command:
+```
+pip install noise numpy pillow
+```
+
+# Installing TerraForge
+You can install TerraForge using [pip](https://pypi.org/project/terraforge-core/).
+```
+pip install terraforge-core
+```
+
+# Using TerraForge
+Assuming that you have TerraForge installed or have the terraforge.py in your working directory, the first thing you have to do is import it into your file.
 
 `from terraforge import TerraForge`
 

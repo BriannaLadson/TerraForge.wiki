@@ -98,7 +98,7 @@ elevation = {
 	"zoom": random.uniform(.1, 1), # Can be 0 < float
 }
 ```
-
+***
 ## Examples
 Now, you have a script that generates a random biome map every time you call it. Below, are some examples.
 

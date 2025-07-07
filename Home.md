@@ -16,6 +16,9 @@ You need to install the following libraries in order to use TerraForge:
 3. [Customizing Biomes](https://github.com/BriannaLadson/TerraForge/wiki/Customizing-Biomes)
 4. [Setting Map Size, Image Size & Output Directory](https://github.com/BriannaLadson/TerraForge/wiki/Setting-Map-Size,-Image-Size-&-Output-Directory)
 
+* Tutorials
+  * How to Randomize Map Generation
+
 ***
 ## 🏰 DungeonForge
 1. [Getting Started with DungeonForge](https://github.com/BriannaLadson/TerraForge/wiki/Getting-Started-With-DungeonForge)

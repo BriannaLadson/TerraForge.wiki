@@ -17,7 +17,7 @@ You need to install the following libraries in order to use TerraForge:
 4. [Setting Map Size, Image Size & Output Directory](https://github.com/BriannaLadson/TerraForge/wiki/Setting-Map-Size,-Image-Size-&-Output-Directory)
 
 * Tutorials
-  * How to Randomize Map Generation
+  * [How to Randomize Map Generation](https://github.com/BriannaLadson/TerraForge/wiki/How-to-Randomize-Map-Generation)
 
 ***
 ## 🏰 DungeonForge

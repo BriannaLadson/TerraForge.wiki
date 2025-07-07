@@ -47,6 +47,7 @@ import random
 ```
 
 **random.randint(min, max)** randomly selects an integer in the range of min and max.
+
 **random.uniform(min, max)** randomly selects a float in the range of min and max.
 
 ***

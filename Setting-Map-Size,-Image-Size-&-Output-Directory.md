@@ -3,7 +3,7 @@ TerraForge allows you to control both the size of the generated map and the dime
 ***
 
 ## Setting the Map Size
-The default map size for TerraForge is 100x100. To change the map size, pass in the map_size parameter and set it to a positive integer. If the map size is smaller than the image size, the map will have a pixelated look.
+The default map size for TerraForge is 300x300. To change the map size, pass in the map_size parameter and set it to a positive integer. If the map size is smaller than the image size, the map will have a pixelated look.
 
 `generator = TerraForge(map_size=200)`
 

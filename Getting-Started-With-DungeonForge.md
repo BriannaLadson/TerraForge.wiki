@@ -1,10 +1,31 @@
-# Setting Up DungeonForge
-In order to use **DungeonForge** you need to either have the dungeonforge.py in your working directory, or the terraforge folder inside of your directory.
+# Requirements
+You'll need to install the following libraries in order to use DungeonForge.
+* [noise](https://pypi.org/project/noise/)
+* [numpy](https://pypi.org/project/numpy/)
+* [pillow](https://pypi.org/project/pillow/)
 
-Once you have that setup, the first thing you need to do is import it into your file.
+You can pip install them by using the following command:
+```
+pip install noise numpy pillow
+```
+
+***
+
+# Installing DungeonForge
+DungeonForge is a part of the TerraForge library so you'll need to install that. 
+
+You can install TerraForge using [pip](https://pypi.org/project/terraforge-core/).
+```
+pip install terraforge-core
+```
+
+***
+
+# Using DungeonForge 
+The first thing you have to do is import DungeonForge into your file.
 
 ```
-from dungeonforge import DungeonForge
+from terraforge import DungeonForge
 ```
 
 Next, you have to initialize it.

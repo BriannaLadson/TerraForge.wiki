@@ -26,4 +26,4 @@ You need to install the following libraries in order to use TerraForge:
 ## 🏰 DungeonForge
 1. [Getting Started with DungeonForge](https://github.com/BriannaLadson/TerraForge/wiki/Getting-Started-With-DungeonForge)
 2. [Customizing the Dungeon](https://github.com/BriannaLadson/TerraForge/wiki/Customizing-the-Dungeon)
-3. [Generating Dungeon Map Images]()
+3. [Generating Dungeon Map Images](https://github.com/BriannaLadson/TerraForge/wiki/Generating-Dungeon-Map-Images)

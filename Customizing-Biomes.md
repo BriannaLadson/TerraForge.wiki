@@ -15,6 +15,12 @@ elevation = {
      "lacunarity": 2,
      "min_color": "#000000",
      "max_color": "#b3e0ff",
+     "falloff": {
+          "type": "radial",
+          "strength": 0,
+     }
+     "zoom": 1,
+     "redistribution": 2,
 }
 		
 noise_types = {
@@ -78,6 +84,16 @@ glacial_peaks = {
           "elevation": (0.6, 1.0),
      },
 }
+```
+This is what a biome dictionary would look like if you were using multiple noise types.
+```
+glacial_peaks = {
+     "color": "#8fa3b4",
+     "rules": {
+          "elevation": (0.6, 1.0),
+          "moisture": (0, .3),
+          "temperature": (0, .1),
+     },
 ```
 ***
 ### Adding the Biomes to TerraForge

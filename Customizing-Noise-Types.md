@@ -2,7 +2,7 @@
 Noise types contain the settings that determine how the map will look when its generated.
 
 ## Customizing the Elevation Noise Type
-By default, TerraForge comes with a single noise type called elevation. If you want to get a different looking map, you're going to need to either change the settings within the elevation noise type or pass in a custom noise type. We'll focus on changing the elevation noise type for now.
+By default, TerraForge comes with three noise types: elevation, moisture, and temperature. If you want to get a different looking map, you're going to need to either change the settings within the noise type(s) or pass in custom noise type(s).
 
 ### Creating the Noise Type Dictionary
 
@@ -64,7 +64,7 @@ Below are images of elevation maps where the min/max colors are different but th
 ![elevation_map](https://github.com/user-attachments/assets/a5ecd6b3-a03b-43d9-a14f-b4009f735cb4)
 
 ### Adding Falloff
-After the noise map is generated, a falloff can be applied to reduce noise values toward the edges of the map while keeping the center values higher. This effect is useful for creating island-like terrain where elevation drops off near the borders.
+After the noise map is generated, a falloff can be applied to further shape the map into island-like terrain.
 
 To set the falloff option, start with adding an empty dictionary.
 
@@ -72,14 +72,27 @@ To set the falloff option, start with adding an empty dictionary.
 falloff = {}
 ```
 
-Next, set the type of falloff to use. The only option available right now is the radial.
-
+Next, set the type of falloff to use. There are currently two falloff types: radial and edge.
 
 ```
 falloff = {
      "type": "radial",
 }
 ```
+
+Radial falloff decreases elevation outward from the center of the map, creating circular terrain that mimics an island. Directly below is a map that has no falloff and a map with a radial falloff.
+
+![biome_map](https://github.com/user-attachments/assets/332fc510-08a3-4183-b040-da640ca19be6)
+
+![biome_map](https://github.com/user-attachments/assets/bb352c42-6d0b-4022-876a-442598a7fdb0)
+
+
+Edge falloff reduces elevation near the edges of the map's rectangle, keeping the central region elevated and better suited for large landmasses like continents. Directly below is a map that has no falloff and a map with an edge falloff.
+
+![biome_map](https://github.com/user-attachments/assets/332fc510-08a3-4183-b040-da640ca19be6)
+
+![biome_map](https://github.com/user-attachments/assets/c417a72a-b6fb-48ae-acd5-d5a671ccc047)
+
 
 Finally, set how strong you want the falloff to be. It has to be a float between 0 and 1. Setting it to 0 disables the falloff.
 
@@ -106,7 +119,7 @@ elevation = {
      }
 }
 ```
-Below are images where the falloff is different but the rest of the settings are the same.
+Below are images where the radial falloff strength gradually increase.
 
 ![biome_map](https://github.com/user-attachments/assets/a5e44df1-ba87-4db9-b25a-7c6f6abab768)
 ![biome_map](https://github.com/user-attachments/assets/1b67813d-41f4-40a3-a725-40dc20b9dc23)
@@ -136,6 +149,31 @@ Below are images of maps where the zoom is different but the rest of the setting
 
 ![biome_map](https://github.com/user-attachments/assets/078f13e8-7b8a-47f7-8d59-ef40e662538c)
 ![biome_map](https://github.com/user-attachments/assets/00b6cc17-b95e-4b45-9f38-ae233d645c07)
+***
+### Adding Redistribution
+Redistribution skews noise values toward higher or lower extremes to control how common certain features are on the map. It can be set to any positive float.
+
+```
+elevation = {
+     "seed": 1, 
+     "octaves": 5, 
+     "persistence": .5, 
+     "lacunarity": 2, 
+     "min_color": "#1a1a2e", 
+     "max_color": "#e94560",
+     "falloff": {
+          "type": "radial",
+          "strength": .5,
+     },
+     "zoom": 1,
+     "redistribution": 2,
+}
+```
+Below are maps with different redistribution values. The right map has a higher redistribution value which causes biomes that occur at lower noise values (an Ocean biome in this case), to occur more frequently.
+
+![biome_map](https://github.com/user-attachments/assets/349680ee-8e6e-4b2b-b6dc-659728fa3e35)
+![biome_map](https://github.com/user-attachments/assets/a7c9efcb-cf19-417c-aac4-c5c0b4d60e42)
+
 ***
 
 ### Adding the Elevation Noise Type to TerraForge

@@ -16,7 +16,7 @@ You need to install the following libraries in order to use TerraForge:
 1. [Getting Started with TerraForge](https://github.com/BriannaLadson/TerraForge/wiki/Getting-Started-with-TerraForge)
 2. [Customizing Noise Types](https://github.com/BriannaLadson/TerraForge/wiki/Customizing-Noise-Types)
 3. [Customizing Biomes](https://github.com/BriannaLadson/TerraForge/wiki/Customizing-Biomes)
-4. [Island Generation Settings]()
+4. [Island Generation Settings](https://github.com/BriannaLadson/TerraForge/wiki/Island-Generation-Settings)
 5. [Setting Map Size, Image Size & Output Directory](https://github.com/BriannaLadson/TerraForge/wiki/Setting-Map-Size,-Image-Size-&-Output-Directory)
 
 * Tutorials

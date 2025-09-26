@@ -1,5 +1,7 @@
 # 🌍 Welcome to TerraForge
-TerraForge is a customizable Python tool for generating maps for games and simulations.
+TerraForge is a Python tool for generating maps for games and simulations.
+* **TerraForge**: Generates procedural biome and island maps using noise-based algorithms. It provides fine-tuned control over terrain shaping, island clustering, and biome simulation via elevation, moisture, and temperature maps.
+* **DungeonForge**: Procedurally generate multi-level dungeons with rooms, corridors, and stairs.
 
 ***
 ## 📦 Dependencies
@@ -14,7 +16,8 @@ You need to install the following libraries in order to use TerraForge:
 1. [Getting Started with TerraForge](https://github.com/BriannaLadson/TerraForge/wiki/Getting-Started-with-TerraForge)
 2. [Customizing Noise Types](https://github.com/BriannaLadson/TerraForge/wiki/Customizing-Noise-Types)
 3. [Customizing Biomes](https://github.com/BriannaLadson/TerraForge/wiki/Customizing-Biomes)
-4. [Setting Map Size, Image Size & Output Directory](https://github.com/BriannaLadson/TerraForge/wiki/Setting-Map-Size,-Image-Size-&-Output-Directory)
+4. [Island Generation Settings]()
+5. [Setting Map Size, Image Size & Output Directory](https://github.com/BriannaLadson/TerraForge/wiki/Setting-Map-Size,-Image-Size-&-Output-Directory)
 
 * Tutorials
   * [How to Randomize Map Generation](https://github.com/BriannaLadson/TerraForge/wiki/How-to-Randomize-Map-Generation)
@@ -23,3 +26,4 @@ You need to install the following libraries in order to use TerraForge:
 ## 🏰 DungeonForge
 1. [Getting Started with DungeonForge](https://github.com/BriannaLadson/TerraForge/wiki/Getting-Started-With-DungeonForge)
 2. [Customizing the Dungeon](https://github.com/BriannaLadson/TerraForge/wiki/Customizing-the-Dungeon)
+3. [Generating Dungeon Map Images]()

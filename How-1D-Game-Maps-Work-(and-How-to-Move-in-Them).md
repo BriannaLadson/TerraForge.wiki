@@ -243,9 +243,7 @@ while True:
 
      cmd = input("-->")
 
-     if cmd == 
-![1_G9cIaBaq45yyPgM5jZUtDg](https://github.com/user-attachments/assets/d44d7adf-23e5-422a-ac09-c209dc90d16f)
-"q":
+     if cmd == "q":
           break
 
      elif cmd == "l" and player_x > 0:

@@ -39,3 +39,4 @@ You need to install the following libraries in order to use TerraForge:
 * [How 1D Game Maps Work (and How to Move in Them)](https://github.com/BriannaLadson/TerraForge/wiki/How-1D-Game-Maps-Work-(and-How-to-Move-in-Them))
 * [How 2D Game Maps Work (and How to Move in Them)](https://github.com/BriannaLadson/TerraForge/wiki/How-2D-Game-Maps-Work-(and-How-to-Move-in-Them))
 * [How to Draw a 2D Tile Map in Python Tkinter](https://github.com/BriannaLadson/TerraForge/wiki/How-to-Draw-a-2D-Tile-Map-in-Python-Tkinter)
+* [How to Build a Zoomable 2D Tile Map in Python Tkinter]()

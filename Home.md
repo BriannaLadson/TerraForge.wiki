@@ -31,6 +31,10 @@ You need to install the following libraries in order to use TerraForge:
 3. [Generating Dungeon Map Images](https://github.com/BriannaLadson/TerraForge/wiki/Generating-Dungeon-Map-Images)
 
 ***
+## TerraForge Studio
+1. [Generate Dungeon Maps w/ TerraForge Studio v0.1.0]()
+
+***
 ## Other Tutorials
 * [How 1D Game Maps Work (and How to Move in Them)](https://github.com/BriannaLadson/TerraForge/wiki/How-1D-Game-Maps-Work-(and-How-to-Move-in-Them))
 * [How 2D Game Maps Work (and How to Move in Them)](https://github.com/BriannaLadson/TerraForge/wiki/How-2D-Game-Maps-Work-(and-How-to-Move-in-Them))

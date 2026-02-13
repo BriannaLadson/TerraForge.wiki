@@ -32,7 +32,7 @@ You need to install the following libraries in order to use TerraForge:
 
 ***
 ## TerraForge Studio
-1. [Generate Dungeon Maps w/ TerraForge Studio v0.1.0]()
+1. [Generate Dungeon Maps w/ TerraForge Studio v0.1.0](https://github.com/BriannaLadson/TerraForge/wiki/Generate-Dungeon-Maps-w--TerraForge-Studio-v0.1.0)
 
 ***
 ## Other Tutorials

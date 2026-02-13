@@ -33,4 +33,4 @@ You need to install the following libraries in order to use TerraForge:
 ***
 ## Other Tutorials
 * [How 1D Game Maps Work (and How to Move in Them)](https://github.com/BriannaLadson/TerraForge/wiki/How-1D-Game-Maps-Work-(and-How-to-Move-in-Them))
-* [How 2D Game Maps Work (and How to Move in Them)]()
+* [How 2D Game Maps Work (and How to Move in Them)](https://github.com/BriannaLadson/TerraForge/wiki/How-2D-Game-Maps-Work-(and-How-to-Move-in-Them))

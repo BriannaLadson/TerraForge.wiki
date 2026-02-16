@@ -36,6 +36,7 @@ frozen_ocean = {}
 snowy_plains = {}
 glacial_peaks = {}
 ```
+
 ***
 ### Adding Color
 The color option determines what color the biome will be on the biome map image that's generated.
@@ -95,6 +96,42 @@ glacial_peaks = {
           "temperature": (0, .1),
      },
 ```
+
+***
+### How Biome Matching Works
+When TerraForge assigns biomes, it evaluates the biome list in order.
+
+For each tile:
+1. TerraForge checks each biome’s rules
+2. If all rules match, that biome is assigned
+3. The algorithm stops at the first match
+
+That means biome order matters. If two biomes overlap, whichever appears first in your biomes list wins.
+
+If a tile doesn’t match any biome rule, TerraForge assigns a fallback color:
+* The fallback is the first biome’s color (if biomes exist)
+* Otherwise, it falls back to #000000
+
+Tip: If you want a predictable fallback, put a “default” biome first with very broad rules.
+
+***
+### Optional IDs and Names
+Biomes can include optional metadata fields:
+* **id** _(string, optional)_: a unique identifier you can use in your own systems (saving/loading, gameplay logic, etc.)
+* **name** _(string, optional)_: a display name for UI or debugging
+
+```
+frozen_ocean = {
+     "id": "frozen_ocean",
+     "name": "Frozen Ocean",
+     "color": "#3b5b6d",
+     "rules": {
+          "elevation": (0.0, 0.3),
+     },
+}
+```
+If **id** is provided, it must be unique across all biomes (TerraForge validates this when importing presets).
+
 ***
 ### Adding the Biomes to TerraForge
 The final step is to add the biomes to TerraForge.
@@ -118,3 +155,23 @@ Pass the biomes into an instance of TerraForge, along with the noise_types dicti
 Now whenever you call the instance's .generate method, it'll use your customized biomes to to build the map.
 
 With these settings, you've created a basic snowy biome setup — and you can expand this even further using multiple noise types!
+
+***
+### Getting a Tile's Biome Color
+After generating a map, you can query the biome color at a tile position using:
+
+```
+color = generator.tile_color(x, y)
+```
+
+Notes:
+* **tile_color()** only works after biomes have been assigned (i.e., after **generate()** or **generate_noise()** runs).
+* Coordinates wrap automatically using modulo, so negative or out-of-range positions still work.
+
+```
+generator = TerraForge(noise_types=noise_types, biomes=biomes)
+generator.generate()
+
+print(generator.tile_color(10, 15))     # "#6e7f88" for example
+print(generator.tile_color(-1, 0))      # wraps around
+```

@@ -18,7 +18,7 @@ You need to install the following libraries in order to use TerraForge:
 3. [Customizing Biomes](https://github.com/BriannaLadson/TerraForge/wiki/Customizing-Biomes)
 4. [Island Generation Settings](https://github.com/BriannaLadson/TerraForge/wiki/Island-Generation-Settings)
 5. [Setting Map Size, Image Size & Output Directory](https://github.com/BriannaLadson/TerraForge/wiki/Setting-Map-Size,-Image-Size-&-Output-Directory)
-6. [Saving & Loading Presets]()
+6. [Saving & Loading Presets](https://github.com/BriannaLadson/TerraForge/wiki/Saving-&-Loading-Presets)
 
 * Tutorials
   * [How to Randomize Map Generation](https://github.com/BriannaLadson/TerraForge/wiki/How-to-Randomize-Map-Generation)

@@ -34,7 +34,7 @@ You need to install the following libraries in order to use TerraForge:
 
 ***
 ## 🏘️ TownForge
-1. [Getting Started with TownForge]()
+1. [Getting Started with TownForge](https://github.com/BriannaLadson/TerraForge/wiki/Getting-Started-with-TownForge)
 
 ***
 ## TerraForge Studio

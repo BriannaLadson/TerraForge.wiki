@@ -2,6 +2,7 @@
 TerraForge is a Python tool for generating maps for games and simulations.
 * **TerraForge**: Generates procedural biome and island maps using noise-based algorithms. It provides fine-tuned control over terrain shaping, island clustering, and biome simulation via elevation, moisture, and temperature maps.
 * **DungeonForge**: Procedurally generate multi-level dungeons with rooms, corridors, and stairs.
+* **TownForge**: Procedurally generates town maps with configurable buildings, randomized layouts, door placement, and image export support.
 
 ***
 ## 📦 Dependencies
@@ -30,6 +31,10 @@ You need to install the following libraries in order to use TerraForge:
 1. [Getting Started with DungeonForge](https://github.com/BriannaLadson/TerraForge/wiki/Getting-Started-With-DungeonForge)
 2. [Customizing the Dungeon](https://github.com/BriannaLadson/TerraForge/wiki/Customizing-the-Dungeon)
 3. [Generating Dungeon Map Images](https://github.com/BriannaLadson/TerraForge/wiki/Generating-Dungeon-Map-Images)
+
+***
+## 🏘️ TownForge
+1. [Getting Started with TownForge]()
 
 ***
 ## TerraForge Studio
